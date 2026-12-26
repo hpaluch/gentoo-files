@@ -1,0 +1,3 @@
+# force ncdu 1.x thas is written in plain C (zero dependencies)
+# mask  ncdu 2.x that depends on hipster language Zig (brings llvm bloat and breaks API with each release)
+>sys-fs/ncdu-2
